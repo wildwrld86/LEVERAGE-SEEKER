@@ -1,0 +1,12 @@
+{
+  "candidate_type": "unverified_source_fingerprint",
+  "notice": "Hash change does not prove material change; manual source verification required.",
+  "observed_at": "2026-12-03T16:40:44Z",
+  "page_title": "AMD AI Developer Program",
+  "previous_sha256": "78e27afcf78e98b38d6e46dab731b411fee60a79a980e58eff66d2336d302959",
+  "review_state": "NEEDS_REVIEW",
+  "source_id": "amd-ai-developer-program",
+  "source_sha256": "f64a013399501863092d4ada778e7cdafbda89bee9b2685b419c9628c05e1a6c",
+  "source_url": "https://developer.amd.com/ai-developer-program/",
+  "subject_id": "amd-ai-developer-program"
+}
