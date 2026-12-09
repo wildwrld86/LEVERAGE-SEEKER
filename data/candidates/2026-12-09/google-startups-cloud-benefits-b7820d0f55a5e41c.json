@@ -1,0 +1,12 @@
+{
+  "candidate_type": "unverified_source_fingerprint",
+  "notice": "Hash change does not prove material change; manual source verification required.",
+  "observed_at": "2026-12-09T00:49:42Z",
+  "page_title": "Startups program eligibility and benefits | Google Cloud",
+  "previous_sha256": "cb3fb4ec0897f34de91e3060260206a146cd073e02742188bb49c89bb8427cf0",
+  "review_state": "NEEDS_REVIEW",
+  "source_id": "google-startups-cloud-benefits",
+  "source_sha256": "b7820d0f55a5e41c681ff847fd18621e39fd8aa62854dd5879410e840d06b400",
+  "source_url": "https://cloud.google.com/startup/benefits",
+  "subject_id": "google-for-startups-cloud-start-tier"
+}
